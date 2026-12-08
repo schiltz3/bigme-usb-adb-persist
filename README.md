@@ -1,4 +1,4 @@
-# bigme-usb-adb-persist
+# bigme usb debugging persists
 
 Keep **USB debugging** enabled on Bigme e-ink devices so `adb` works over USB-C.
 No root required.
